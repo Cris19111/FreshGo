@@ -1,0 +1,239 @@
+/*
+ * FreshGo Market — Estilos CSS
+ * Proyecto 2 — Desarrollo de Software VII — UTP 2026
+ */
+
+/* ===== Tipografía y Base ===== */
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+    color: #333;
+}
+
+/* ===== Header con imagen de fondo ===== */
+header {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url('https://conambiental.com/wp-content/uploads/2025/05/15-verduras-verdes.jpeg');
+    background-size: cover;
+    background-position: center;
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+}
+
+header h1 {
+    color: #ffffff;
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+header .lead {
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.4);
+}
+
+/* ===== Encabezados ===== */
+h2 {
+    color: #198754;
+}
+
+/* ===== Footer ===== */
+footer {
+    margin-top: 50px;
+}
+
+/* ===== Imágenes de tarjetas ===== */
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+/* ===== Barra de navegación ===== */
+.barra {
+    background-color: #000000;
+    padding: 15px;
+}
+
+/* Letras del menú */
+.navbar-nav .nav-link {
+    color: white !important;
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 10px;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+/* Hover en nav links */
+.navbar-nav .nav-link:hover {
+    color: #86efac !important;
+    transform: translateY(-1px);
+}
+
+/* Logo/navbar brand */
+.navbar-brand {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ffffff !important;
+}
+
+.navbar-brand:hover {
+    color: #86efac !important;
+}
+
+/* ===== Cards de Productos — Animación hover ===== */
+.producto-card {
+    transition: all 0.3s ease;
+    overflow: hidden;
+}
+
+.producto-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 30px rgba(25, 135, 84, 0.15) !important;
+}
+
+.producto-card .card-img-top {
+    transition: transform 0.4s ease;
+}
+
+.producto-card:hover .card-img-top {
+    transform: scale(1.05);
+}
+
+/* ===== Badge del carrito ===== */
+#cart-badge {
+    font-size: 0.65rem;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: translate(-50%, -50%) scale(1); }
+    50% { transform: translate(-50%, -50%) scale(1.15); }
+    100% { transform: translate(-50%, -50%) scale(1); }
+}
+
+/* ===== Flash alerts ===== */
+.alert {
+    border: none;
+    font-weight: 500;
+}
+
+/* ===== Botones ===== */
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+    transition: all 0.3s ease;
+}
+
+.btn-success:hover {
+    background-color: #146c43;
+    border-color: #146c43;
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(25, 135, 84, 0.3);
+}
+
+.btn-outline-success {
+    transition: all 0.3s ease;
+}
+
+.btn-outline-success:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 12px rgba(25, 135, 84, 0.3);
+}
+
+/* ===== Card de login/registro ===== */
+.card {
+    transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* ===== Lista de categorías ===== */
+.list-group-item {
+    transition: background-color 0.2s ease;
+    border-left: 3px solid transparent;
+}
+
+.list-group-item:hover {
+    background-color: #f0fdf4;
+    border-left: 3px solid #198754;
+}
+
+.list-group-item.active {
+    background-color: #198754;
+    border-color: #198754;
+    border-left: 3px solid #0d6832;
+}
+
+/* ===== Tabla del carrito ===== */
+.table-success {
+    background-color: #d1e7dd !important;
+}
+
+/* ===== Breadcrumb ===== */
+.breadcrumb-item + .breadcrumb-item::before {
+    color: #198754;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+    header {
+        height: 200px;
+    }
+
+    header img {
+        width: 200px;
+    }
+
+    header h1 {
+        font-size: 1.5rem;
+    }
+
+    .navbar-nav .nav-link {
+        font-size: 14px;
+        margin-left: 0;
+    }
+
+    .card-img-top {
+        height: 180px;
+    }
+}
+
+/* ===== Animación de entrada ===== */
+.container {
+    animation: fadeInUp 0.5s ease;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== Scrollbar personalizado ===== */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #198754;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #146c43;
+}
